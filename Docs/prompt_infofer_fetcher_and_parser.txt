@@ -1,0 +1,22 @@
+Please create me a python 3.14.0 method that parses data from a train website.
+
+The method should be called get_trains_between_stations and have as input:
+- departure_station (string, example Chitila)
+- arrival_station (string, example Bucuresti-(toate-statiile))
+- date (string in dd.mm.yyyy format, example 18.06.2026)
+
+An example curl to access website is in search_curl.txt, an example response is in search_response.html
+
+This fetches another page to get all info named GetItineraries, see the curl of it in GetItineraries_curl.txt and the response of it in GetItineraries_response.html
+
+The output of the method should be a list of elements, each element being a dict with these fields (also gave you example values taken from the above GetItineraries_response.html):
+- departure_time: 05:28
+- departure_station: Chitila
+- arrival_time: 05:41
+- arrival_station: Bucuresti Nord
+- trip_stops: 1
+- trip_minutes: 13
+- delay_minutes: 19
+- train_operator: CFR Calatori
+- train_category: R
+- train_number: 9102

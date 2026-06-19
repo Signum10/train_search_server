@@ -1,0 +1,15 @@
+curl 'https://mersultrenurilor.infofer.ro/ro-RO/Rute-trenuri/Chitila/Bucuresti-(toate-statiile)?DepartureDate=18.06.2026&TimeSelectionId=0&MinutesInDay=0&OrderingTypeId=0&ConnectionsTypeId=1&BetweenTrainsMinimumMinutes=&ChangeStationName=' \
+  -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' \
+  -H 'Accept-Language: en-US,en;q=0.9,ro;q=0.8' \
+  -H 'Connection: keep-alive' \
+  -b 'CookieResponse=NS; .AspNetCore.Antiforgery.47DEQpj8HBQ=CfDJ8Lk_v7Ae1z5CvKr7Ojn_1My40TzouXvBkkP1AerGeUUcpMJnVV00SIXQWOaKawPDelQK35qzFldWLvvmQjdV1olHMf0c-YmbjnZrFIPFmk3XVEGq8q7vFDk1X-HR5QpvcmrMCQQWdB0aTqUBQQKhDGQ; MT=5; __utma=209631630.281442993.1761221047.1761293934.1781791077.4; __utmc=209631630; __utmz=209631630.1781791077.4.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1; __utmb=209631630.1.10.1781791077' \
+  -H 'Referer: https://mersultrenurilor.infofer.ro/ro-RO/Itineraries' \
+  -H 'Sec-Fetch-Dest: document' \
+  -H 'Sec-Fetch-Mode: navigate' \
+  -H 'Sec-Fetch-Site: same-origin' \
+  -H 'Sec-Fetch-User: ?1' \
+  -H 'Upgrade-Insecure-Requests: 1' \
+  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36' \
+  -H 'sec-ch-ua: "Google Chrome";v="149", "Chromium";v="149", "Not)A;Brand";v="24"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "Windows"'

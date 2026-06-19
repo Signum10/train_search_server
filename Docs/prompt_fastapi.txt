@@ -1,0 +1,26 @@
+Please create for me a python 3.14.0 FastAPI server code.
+
+Should have just one endpoint, don't know a good names for it, it is to search for trains departing at a station and arriving at another.
+
+This endpoint calls a method in file infofer.py named get_trains_between_stations. This method is provided as input:
+- departure_station (string, example Chitila)
+- arrival_station (string, example Bucuresti-(toate-statiile))
+- date (string in dd.mm.yyyy format, example 18.06.2026)
+
+And returns as output a list of elements, each element being a dict with these fields (also have some examples here):
+- departure_time: 05:28
+- departure_station: Chitila
+- arrival_time: 05:41
+- arrival_station: Bucuresti Nord
+- trip_stops: 1
+- trip_minutes: 13
+- delay_minutes: 19
+- train_operator: CFR Calatori
+- train_category: R
+- train_number: 9102
+
+The endpoint's input should match the get_trains_between_stations input (maybe have a check that the date string is valid, departure_station and arrival_station can be any string practically).
+
+The endpoint's output should be similarly a list of elements, each element being a dict with the same fields (but return data as JSON). Also add though a timestamp when the data was populated (an UTC string).
+
+Since get_trains_between_stations is a little heavy on processing, it's best to cache the information for the clients. Caching for 1 minute the results for a query should be good enough.

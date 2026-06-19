@@ -1,0 +1,17 @@
+curl 'https://mersultrenurilor.infofer.ro/ro-RO/Itineraries/GetItineraries' \
+  -H 'Accept: */*' \
+  -H 'Accept-Language: en-US,en;q=0.9,ro;q=0.8' \
+  -H 'Connection: keep-alive' \
+  -H 'Content-Type: application/x-www-form-urlencoded; charset=UTF-8' \
+  -b 'CookieResponse=NS; .AspNetCore.Antiforgery.47DEQpj8HBQ=CfDJ8Lk_v7Ae1z5CvKr7Ojn_1My40TzouXvBkkP1AerGeUUcpMJnVV00SIXQWOaKawPDelQK35qzFldWLvvmQjdV1olHMf0c-YmbjnZrFIPFmk3XVEGq8q7vFDk1X-HR5QpvcmrMCQQWdB0aTqUBQQKhDGQ; MT=5; __utma=209631630.281442993.1761221047.1761293934.1781791077.4; __utmc=209631630; __utmz=209631630.1781791077.4.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1; __utmb=209631630.1.10.1781791077' \
+  -H 'Origin: https://mersultrenurilor.infofer.ro' \
+  -H 'Referer: https://mersultrenurilor.infofer.ro/ro-RO/Rute-trenuri/Chitila/Bucuresti-(toate-statiile)?DepartureDate=18.06.2026&TimeSelectionId=0&MinutesInDay=0&OrderingTypeId=0&ConnectionsTypeId=1&BetweenTrainsMinimumMinutes=&ChangeStationName=' \
+  -H 'Sec-Fetch-Dest: empty' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Sec-Fetch-Site: same-origin' \
+  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36' \
+  -H 'X-Requested-With: XMLHttpRequest' \
+  -H 'sec-ch-ua: "Google Chrome";v="149", "Chromium";v="149", "Not)A;Brand";v="24"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "Windows"' \
+  --data-raw 'ArrivalStationName=Bucuresti-(toate-statiile)&ArrivalTrainRunningNumber=&ChangeStationName=&ConnectionsTypeId=1&DepartureDate=18.06.2026&DepartureStationName=Chitila&DepartureTrainRunningNumber=&MinutesInDay=0&OrderingTypeId=0&TimeSelectionId=0&ReCaptcha=&ConfirmationKey=CfDJ8Lk_v7Ae1z5CvKr7Ojn_1Mw1Ln12-g8K1C4d_veABt33i4ItNlbLuVPVZltQD-qK5Y2xAR_ncZmqLfzM3zXWjbfyq3S_2oix7MtDzEvnP0-n_gnplQgd_CNSZubeTnzPjw&IsBikesServiceRequired=False&IsOnlineBuyingRequired=False&IsBarRestaurantServiceRequired=False&IsSleeperCouchetteServiceRequired=False&BetweenTrainsMinimumMinutes=&IsSearchWanted=False&IsReCaptchaFailed=False&__RequestVerificationToken=CfDJ8Lk_v7Ae1z5CvKr7Ojn_1My3InDjm9SWbwKz1nYGmCAJPHjvaf9ZlLm3mEytKt5bj_7dKjSH_Ef6g4bVneDdUkBiNvkXC1aHbRPZqelHhq_4I7tqhGcbfEiHVMbcFA4dCklWMj3xrxRKpHnu_IngY1c'
